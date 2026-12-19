@@ -1,0 +1,47 @@
+\documentclass{article}
+\usepackage{graphicx}
+\usepackage{hyperref}
+\title{A Demo Paper for Static Checks}
+\begin{document}
+\begin{abstract}
+We propose a novel method that is great for testing. It isn't meant to be a real paper, but it demonstrates several issues that the checker should find. This abstract is short deliberately for the fixture. We delve into the problem of checking papers automatically. Our experiments show large gains on ImageNet, CIFAR-10, and other datasets, but we do not provide all details here.
+\end{abstract}
+
+\section{Introduction}
+This is a test sentence that claims something is commonly assumed without any citation. The method achieves 81.234\% accuracy on the benchmark. We show that \citep{smith2020} proposed a related approach. e.g. this line has a bad usage. We can't rely on contractions.
+
+This is a short paragraph.
+
+\subsubsection{A Forbidden Level}
+Some text here with a sentence---and another dash---to trigger the dash check. More dashes---here---and---there---to exceed the threshold. The contribution is novel and great, as shown in prior work\citep{smith2020}. The results are shown in Figure~\ref{fig:demo} and Table~\ref{tab:demo}. We analyze the failure cases in the appendix.
+
+\section{Related Work}
+\subsection{Sub area}
+Related work text.
+
+\section{Method}
+\subsection{Only One Subsection}
+Method text with \textbf{one bold phrase} and \textbf{another bold phrase} in the same line, which should be flagged as excessive bold.
+
+\begin{figure}[t]
+\includegraphics[width=0.8\linewidth]{figures/demo.png}
+\caption{A demo figure with a caption.}
+\label{fig:demo}
+\end{figure}
+
+\begin{table}[t]
+\begin{tabular}{|l|c|}
+\hline
+Method & Accuracy \\
+\hline
+Ours & \textbf{90.1} \\
+\hline
+\end{tabular}
+\caption{A demo table whose caption is placed after the tabular.}
+\label{tab:demo}
+\end{table}
+
+\appendix
+\section{\Large Appendix}
+We refer to Appendix B in the text, but this fixture does not define it. TODO: fix this.
+\end{document}
